@@ -41,7 +41,7 @@ jobs:
 
       - name: Build EXEs
         shell: pwsh
-        run: powershell -ExecutionPolicy Bypass -File windows_build/build_windows_exe.ps1
+        run: powershell -ExecutionPolicy Bypass -File windows_build/build_windows_exe.ps1 -PythonExe "$env:pythonLocation\python.exe"
 
       - name: Install Inno Setup
         shell: pwsh
